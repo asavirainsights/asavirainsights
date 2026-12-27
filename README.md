@@ -12,9 +12,29 @@
 </div>
 
 ---
-### 🎓 Education
-**BS Software Engineering**, Abasyn University, Peshawar
+
+## 🎓 Education
+
+**BS Software Engineering**, Abasyn University, Peshawar  
 CGPA: **3.83 / 4.0** · Graduating 2027
+
+---
+
+<!-- Featured Projects -->
+## 🚀 Featured Projects
+
+<a href="https://github.com/asavirainsights/Intelligent-Lakehouse-Optimizer">
+  <img src="https://raw.githubusercontent.com/asavirainsights/Intelligent-Lakehouse-Optimizer/main/docs/images/banner.svg" alt="Intelligent Lakehouse Optimizer: when does reorganizing a table pay for itself?" width="100%" />
+</a>
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Intelligent Lakehouse Optimizer](https://github.com/asavirainsights/Intelligent-Lakehouse-Optimizer)** | Studies when reorganizing a table pays for itself, with learned query-time prediction and 7 controlled experiments. [Read the report](https://github.com/asavirainsights/Intelligent-Lakehouse-Optimizer/blob/main/docs/research-report.md) | DuckDB, Delta Lake, scikit-learn, Streamlit |
+| **[GridPulse](https://github.com/asavirainsights/gridpulse)** | Demand and solar forecasts that drive a battery scheduler, tested by replaying 184 real days | Python |
+| **[Crypto Data Pipeline](https://github.com/asavirainsights/crypto-data-pipeline)** | Real-time crypto prices, from the CoinGecko API to a live dashboard | Python, Snowflake, dbt, Streamlit |
+
+---
+
 <!-- Skills Section -->
 ## 🛠️ Skills & Technologies
 
@@ -63,12 +83,7 @@ CGPA: **3.83 / 4.0** · Graduating 2027
 <!-- GitHub Stats -->
 ## 📈 GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=asavirainsights&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asavirainsights&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</div>
-<br/>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=asavirainsights&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=asavirainsights&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
 
 ---
@@ -85,7 +100,7 @@ CGPA: **3.83 / 4.0** · Graduating 2027
 ## 🤝 Connect With Me
 <div align="left">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asavirajamil)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/asavira-jamil-726b72274)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://kaggle.com/asavirainsights)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asavirajamil244@gmail.com)
 
